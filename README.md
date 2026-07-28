@@ -63,14 +63,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=codewithzaqar&theme=github-dark"/>
-</p>
-
----
-
 ## 📈 Contribution Graph
 
 <p align="left"> 
