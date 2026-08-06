@@ -59,7 +59,7 @@
 
 | Project | Description |
 |---------|-------------|
-| **Kryon** | Modern programming language |
+| N/A | N/A |
 
 ---
 
