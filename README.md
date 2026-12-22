@@ -46,6 +46,7 @@
 ![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
 ![Sublime Text](https://img.shields.io/badge/Sublime_Text-black?style=for-the-badge&logo=sublimetext)
+![Vim](https://img.shields.io/badge/Vim-black?style=for-the-badge&logo=vim)
 
 ## 🗣️ I Also Speak
 
